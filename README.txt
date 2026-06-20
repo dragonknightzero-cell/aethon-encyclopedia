@@ -1,0 +1,1 @@
+Static hosted website. Upload the full folder to Netlify, GitHub Pages, Neocities, Cloudflare Pages, or any static host. Edit entries as normal HTML files.
